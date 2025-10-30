@@ -1,0 +1,94 @@
+time="2025-10-25T12:05:42+05:30" level=warning msg="/Users/admin/Downloads/CodeMaster/CodeMaster - Copy/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+codemaster-backend-api  | 
+codemaster-backend-api  | > codemaster-backend@1.0.0 start
+codemaster-backend-api  | > node server.js
+codemaster-backend-api  | 
+codemaster-backend-api  | (node:18) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+codemaster-backend-api  | (Use `node --trace-warnings ...` to show where the warning was created)
+codemaster-backend-api  | (node:18) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+codemaster-backend-api  | Server is running on port 5001
+codemaster-backend-api  | MongoDB connected successfully
+codemaster-backend-api  | User connected: 1T2HKBgt0BzjAOIMAAAB
+codemaster-backend-api  | User connected: m34CEe003BCaT3yJAAAD
+codemaster-backend-api  | TokenExpiredError: jwt expired
+codemaster-backend-api  |     at /app/node_modules/jsonwebtoken/verify.js:190:21
+codemaster-backend-api  |     at getSecret (/app/node_modules/jsonwebtoken/verify.js:97:14)
+codemaster-backend-api  |     at module.exports [as verify] (/app/node_modules/jsonwebtoken/verify.js:101:10)
+codemaster-backend-api  |     at protect (/app/middleware/authMiddleware.js:16:33)
+codemaster-backend-api  |     at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)
+codemaster-backend-api  |     at next (/app/node_modules/express/lib/router/route.js:149:13)
+codemaster-backend-api  |     at Route.dispatch (/app/node_modules/express/lib/router/route.js:119:3)
+codemaster-backend-api  |     at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)
+codemaster-backend-api  |     at /app/node_modules/express/lib/router/index.js:284:15
+codemaster-backend-api  |     at Function.process_params (/app/node_modules/express/lib/router/index.js:346:12) {
+codemaster-backend-api  |   expiredAt: 2025-10-24T01:41:25.000Z
+codemaster-backend-api  | }
+codemaster-backend-api  | User disconnected: m34CEe003BCaT3yJAAAD
+codemaster-backend-api  | User connected: Vlx_0XL1jhlhv-2KAAAG
+codemaster-backend-api  | TokenExpiredError: jwt expired
+codemaster-backend-api  |     at /app/node_modules/jsonwebtoken/verify.js:190:21
+codemaster-backend-api  |     at getSecret (/app/node_modules/jsonwebtoken/verify.js:97:14)
+codemaster-backend-api  |     at module.exports [as verify] (/app/node_modules/jsonwebtoken/verify.js:101:10)
+codemaster-backend-api  |     at protect (/app/middleware/authMiddleware.js:16:33)
+codemaster-backend-api  |     at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)
+codemaster-backend-api  |     at next (/app/node_modules/express/lib/router/route.js:149:13)
+codemaster-backend-api  |     at Route.dispatch (/app/node_modules/express/lib/router/route.js:119:3)
+codemaster-backend-api  |     at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)
+codemaster-backend-api  |     at /app/node_modules/express/lib/router/index.js:284:15
+codemaster-backend-api  |     at Function.process_params (/app/node_modules/express/lib/router/index.js:346:12) {
+codemaster-backend-api  |   expiredAt: 2025-09-30T04:37:58.000Z
+codemaster-backend-api  | }
+codemaster-backend-api  | User disconnected: Vlx_0XL1jhlhv-2KAAAG
+codemaster-backend-api  | User connected: kRFLAIXLMlw0Ql5bAAAJ
+codemaster-backend-api  | Submission 68fc6dc12ef4946c451322fa sent to queue
+codemaster-backend-api  | User kRFLAIXLMlw0Ql5bAAAJ joined submission room: 68fc6dc12ef4946c451322fa
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6dc12ef4946c451322fa',
+codemaster-backend-api  |   status: 'Processing',
+codemaster-backend-api  |   submissionId: '68fc6dc12ef4946c451322fa'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6dc12ef4946c451322fa: Processing
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6dc12ef4946c451322fa',
+codemaster-backend-api  |   status: 'Processing',
+codemaster-backend-api  |   submissionId: '68fc6dc12ef4946c451322fa'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6dc12ef4946c451322fa: Processing
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6dc12ef4946c451322fa',
+codemaster-backend-api  |   status: 'Processing',
+codemaster-backend-api  |   submissionId: '68fc6dc12ef4946c451322fa'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6dc12ef4946c451322fa: Processing
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6dc12ef4946c451322fa',
+codemaster-backend-api  |   status: 'Runtime Error',
+codemaster-backend-api  |   submissionId: '68fc6dc12ef4946c451322fa'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6dc12ef4946c451322fa: Runtime Error
+codemaster-backend-api  | Submission 68fc6e492ef4946c451322fc sent to queue
+codemaster-backend-api  | User kRFLAIXLMlw0Ql5bAAAJ joined submission room: 68fc6e492ef4946c451322fc
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6e492ef4946c451322fc',
+codemaster-backend-api  |   status: 'Processing',
+codemaster-backend-api  |   submissionId: '68fc6e492ef4946c451322fc'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6e492ef4946c451322fc: Processing
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6e492ef4946c451322fc',
+codemaster-backend-api  |   status: 'Processing',
+codemaster-backend-api  |   submissionId: '68fc6e492ef4946c451322fc'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6e492ef4946c451322fc: Processing
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6e492ef4946c451322fc',
+codemaster-backend-api  |   status: 'Processing',
+codemaster-backend-api  |   submissionId: '68fc6e492ef4946c451322fc'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6e492ef4946c451322fc: Processing
+codemaster-backend-api  | 📡 Received submission-room-update from 1T2HKBgt0BzjAOIMAAAB: {
+codemaster-backend-api  |   room: 'submission-68fc6e492ef4946c451322fc',
+codemaster-backend-api  |   status: 'Runtime Error',
+codemaster-backend-api  |   submissionId: '68fc6e492ef4946c451322fc'
+codemaster-backend-api  | }
+codemaster-backend-api  | 📤 Broadcasting to room submission-68fc6e492ef4946c451322fc: Runtime Error

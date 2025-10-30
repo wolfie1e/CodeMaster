@@ -1,0 +1,17 @@
+time="2025-10-25T12:05:43+05:30" level=warning msg="/Users/admin/Downloads/CodeMaster/CodeMaster - Copy/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+codemaster-redis  | 1:C 25 Oct 2025 06:18:29.483 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+codemaster-redis  | 1:C 25 Oct 2025 06:18:29.483 * Redis version=7.4.6, bits=64, commit=00000000, modified=0, pid=1, just started
+codemaster-redis  | 1:C 25 Oct 2025 06:18:29.483 * Configuration loaded
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.483 * monotonic clock: POSIX clock_gettime
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.485 * Running mode=standalone, port=6379.
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.494 * Server initialized
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.503 * Reading RDB base file on AOF loading...
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.504 * Loading RDB produced by version 7.4.6
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.505 * RDB age 255 seconds
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.505 * RDB memory usage when created 0.90 Mb
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.505 * RDB is base AOF
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.505 * Done loading RDB, keys loaded: 0, keys expired: 0.
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.506 * DB loaded from base file appendonly.aof.1.base.rdb: 0.011 seconds
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.506 * DB loaded from append only file: 0.012 seconds
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.506 * Opening AOF incr file appendonly.aof.1.incr.aof on server start
+codemaster-redis  | 1:M 25 Oct 2025 06:18:29.506 * Ready to accept connections tcp

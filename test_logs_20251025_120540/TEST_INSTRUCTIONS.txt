@@ -1,0 +1,148 @@
+═══════════════════════════════════════════════════════════════════════════
+                    MANUAL TESTING INSTRUCTIONS
+═══════════════════════════════════════════════════════════════════════════
+
+IMPORTANT: Keep this terminal open while testing to monitor logs in real-time.
+
+TEST SEQUENCE:
+═════════════
+
+1. TEST CORRECT SOLUTION - TWO SUM (Array-based)
+   ─────────────────────────────────────────────
+   a) Open http://localhost:5173 in browser
+   b) Find "Two Sum" problem
+   c) Paste this solution:
+      
+      def two_sum(nums, target):
+          num_map = {}
+          for i, num in enumerate(nums):
+              complement = target - num
+              if complement in num_map:
+                  return [num_map[complement], i]
+              num_map[num] = i
+          return []
+   
+   d) Click Submit
+   e) Verify:
+      - Status changes to "Processing" then "Accepted"
+      - Accuracy shows "100%"
+      - All test cases pass
+      - No console errors
+
+2. TEST CORRECT SOLUTION - ADD BINARY (String-based)
+   ──────────────────────────────────────────────────
+   a) Find "Add Binary" problem
+   b) Paste this solution:
+      
+      def add_binary(a, b):
+          return bin(int(a, 2) + int(b, 2))[2:]
+   
+   c) Click Submit
+   d) Verify:
+      - Status: "Accepted"
+      - Accuracy: "100%"
+      - No string parsing errors
+      - All test cases pass
+
+3. TEST CORRECT SOLUTION - MIN STACK (Class-based)
+   ───────────────────────────────────────────────
+   a) Find "Min Stack" problem
+   b) Paste this solution:
+      
+      class MinStack:
+          def __init__(self):
+              self.stack = []
+              self.min_stack = []
+          
+          def push(self, val):
+              self.stack.append(val)
+              if not self.min_stack or val <= self.min_stack[-1]:
+                  self.min_stack.append(val)
+          
+          def pop(self):
+              if self.stack[-1] == self.min_stack[-1]:
+                  self.min_stack.pop()
+              self.stack.pop()
+          
+          def top(self):
+              return self.stack[-1]
+          
+          def get_min(self):
+              return self.min_stack[-1]
+   
+   c) Click Submit
+   d) Verify:
+      - Status: "Accepted"
+      - Accuracy: "100%"
+      - Class wrapper works
+      - All test cases pass
+
+4. TEST WRONG SOLUTION - INCORRECT LOGIC
+   ─────────────────────────────────────
+   a) Find any problem (e.g., "Two Sum")
+   b) Paste this WRONG solution:
+      
+      def two_sum(nums, target):
+          return [0, 1]
+   
+   c) Click Submit
+   d) Verify:
+      - Status: "Wrong Answer"
+      - Accuracy: < 100% (e.g., 25%, 50%)
+      - Failed test cases displayed
+      - Expected vs actual output shown
+      - No system crash
+
+5. TEST RUNTIME ERROR - INVALID SYNTAX
+   ───────────────────────────────────
+   a) Find any problem
+   b) Paste this INVALID solution:
+      
+      def solution(arr, val):
+          this is not valid python syntax
+          return arr
+   
+   c) Click Submit
+   d) Verify:
+      - Status: "Runtime Error"
+      - Error message displayed
+      - Error details shown
+      - No system crash
+
+MONITORING:
+═══════════
+
+During testing, watch for:
+- Backend logs: Real-time submission processing
+- Judge worker logs: Code execution and results
+- Frontend logs: UI updates and Socket.IO messages
+- Browser console: Socket.IO connection and updates
+
+EXPECTED BEHAVIOR:
+══════════════════
+
+✅ Correct Solutions:
+   - Status: Accepted
+   - Accuracy: 100%
+   - All tests pass
+   - Message: "Code has passed"
+
+✅ Wrong Solutions:
+   - Status: Wrong Answer
+   - Accuracy: < 100%
+   - Failed tests shown
+   - Expected vs actual displayed
+
+✅ Runtime Errors:
+   - Status: Runtime Error
+   - Error message shown
+   - Error details visible
+   - System recovers
+
+✅ Real-Time Updates:
+   - Status updates without page refresh
+   - Updates appear within 100ms
+   - Socket.IO connected message in console
+   - No JavaScript errors
+
+═══════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,181 @@
+[
+  {
+    "name": "Two Sum - Correct Solution",
+    "type": "array-based",
+    "problemTitle": "Two Sum",
+    "code": "def two_sum(nums, target):\n    num_map = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in num_map:\n            return [num_map[complement], i]\n        num_map[num] = i\n    return []",
+    "expectedStatus": "Accepted",
+    "expectedAccuracy": 100,
+    "result": "PASSED",
+    "submission": {
+      "id": "69039cf335665b97f1184986",
+      "status": "Accepted",
+      "accuracy": 0,
+      "score": 100,
+      "testResults": [
+        {
+          "testCase": 1,
+          "passed": true,
+          "input": "[2,7,11,15]\n9",
+          "expected": "[0,1]",
+          "actual": "[0,1]",
+          "executionTime": 30,
+          "_id": "69039cf3ade266648ec34711"
+        },
+        {
+          "testCase": 2,
+          "passed": true,
+          "input": "[3,2,4]\n6",
+          "expected": "[1,2]",
+          "actual": "[1,2]",
+          "executionTime": 25,
+          "_id": "69039cf3ade266648ec34712"
+        },
+        {
+          "testCase": 3,
+          "passed": true,
+          "input": "[Hidden]",
+          "expected": "[Hidden]",
+          "actual": "[0,1]",
+          "executionTime": 36,
+          "_id": "69039cf3ade266648ec34713"
+        }
+      ],
+      "output": "All test cases passed!"
+    }
+  },
+  {
+    "name": "Add Binary - Correct Solution",
+    "type": "string-based",
+    "problemTitle": "Add Binary",
+    "code": "def add_binary(a, b):\n    return bin(int(a, 2) + int(b, 2))[2:]",
+    "expectedStatus": "Accepted",
+    "expectedAccuracy": 100,
+    "result": "PASSED",
+    "submission": {
+      "id": "69039cf635665b97f1184991",
+      "status": "Accepted",
+      "accuracy": 0,
+      "score": 100,
+      "testResults": [
+        {
+          "testCase": 1,
+          "passed": true,
+          "input": "11\n1",
+          "expected": "100",
+          "actual": "\"100\"",
+          "executionTime": 25,
+          "_id": "69039cf7ade266648ec3471d"
+        },
+        {
+          "testCase": 2,
+          "passed": true,
+          "input": "1010\n1011",
+          "expected": "10101",
+          "actual": "\"10101\"",
+          "executionTime": 26,
+          "_id": "69039cf7ade266648ec3471e"
+        },
+        {
+          "testCase": 3,
+          "passed": true,
+          "input": "[Hidden]",
+          "expected": "[Hidden]",
+          "actual": "\"0\"",
+          "executionTime": 23,
+          "_id": "69039cf7ade266648ec3471f"
+        }
+      ],
+      "output": "All test cases passed!"
+    }
+  },
+  {
+    "name": "Min Stack - Correct Solution",
+    "type": "class-based",
+    "problemTitle": "Min Stack",
+    "code": "class MinStack:\n    def __init__(self):\n        self.stack = []\n        self.min_stack = []\n    \n    def push(self, val):\n        self.stack.append(val)\n        if not self.min_stack or val <= self.min_stack[-1]:\n            self.min_stack.append(val)\n    \n    def pop(self):\n        if self.stack[-1] == self.min_stack[-1]:\n            self.min_stack.pop()\n        self.stack.pop()\n    \n    def top(self):\n        return self.stack[-1]\n    \n    def get_min(self):\n        return self.min_stack[-1]",
+    "expectedStatus": "Accepted",
+    "expectedAccuracy": 100,
+    "result": "PASSED",
+    "submission": {
+      "id": "69039cf935665b97f118499c",
+      "status": "Accepted",
+      "accuracy": 0,
+      "score": 100,
+      "testResults": [
+        {
+          "testCase": 1,
+          "passed": true,
+          "input": "[\"MinStack\",\"push\",\"push\",\"push\",\"getMin\",\"pop\",\"top\",\"getMin\"]\n[[],[-2],[0],[-3],[],[],[],[]]",
+          "expected": "[null,null,null,null,-3,null,0,-2]",
+          "actual": "[null,null,null,null,-3,null,0,-2]",
+          "executionTime": 25,
+          "_id": "69039cfaade266648ec34727"
+        },
+        {
+          "testCase": 2,
+          "passed": true,
+          "input": "[Hidden]",
+          "expected": "[Hidden]",
+          "actual": "[null,null,null,0]",
+          "executionTime": 25,
+          "_id": "69039cfaade266648ec34728"
+        }
+      ],
+      "output": "All test cases passed!"
+    }
+  },
+  {
+    "name": "Two Sum - Wrong Logic",
+    "type": "wrong-answer",
+    "problemTitle": "Two Sum",
+    "code": "def two_sum(nums, target):\n    return [0, 1]",
+    "expectedStatus": "Wrong Answer",
+    "expectedAccuracy": "less than 100",
+    "result": "PASSED",
+    "submission": {
+      "id": "69039cfd35665b97f11849a6",
+      "status": "Wrong Answer",
+      "accuracy": 0,
+      "score": 50,
+      "testResults": [
+        {
+          "testCase": 1,
+          "passed": true,
+          "input": "[2,7,11,15]\n9",
+          "expected": "[0,1]",
+          "actual": "[0,1]",
+          "executionTime": 24,
+          "_id": "69039cfdade266648ec34732"
+        },
+        {
+          "testCase": 2,
+          "passed": false,
+          "input": "[3,2,4]\n6",
+          "expected": "[1,2]",
+          "actual": "[0,1]",
+          "executionTime": 27,
+          "_id": "69039cfdade266648ec34733"
+        }
+      ],
+      "output": "Failed on test case 2"
+    }
+  },
+  {
+    "name": "Runtime Error - Invalid Syntax",
+    "type": "runtime-error",
+    "problemTitle": "Two Sum",
+    "code": "def solution(arr, val):\n    this is not valid python syntax\n    return arr",
+    "expectedStatus": "Runtime Error",
+    "expectedAccuracy": 0,
+    "result": "PASSED",
+    "submission": {
+      "id": "69039d0035665b97f11849b0",
+      "status": "Runtime Error",
+      "accuracy": 0,
+      "score": 0,
+      "testResults": [],
+      "output": "  File \"/tmp/codemaster-judge/1761844480216-3aec20hgm/solution.py\", line 6\n    this is not valid python syntax\n                      ^^^^^^\nSyntaxError: invalid syntax\n"
+    }
+  }
+]

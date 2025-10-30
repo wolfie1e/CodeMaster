@@ -1,0 +1,71 @@
+time="2025-10-25T12:05:42+05:30" level=warning msg="/Users/admin/Downloads/CodeMaster/CodeMaster - Copy/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+codemaster-judge-worker  | 
+codemaster-judge-worker  | > codemaster-backend@1.0.0 judge
+codemaster-judge-worker  | > node judge/judgeWorker.js
+codemaster-judge-worker  | 
+codemaster-judge-worker  | Judge Worker: Connecting to Socket.IO at: http://backend-api:5001
+codemaster-judge-worker  | Judge Worker: Starting in direct execution mode (no Docker)
+codemaster-judge-worker  | Environment variables:
+codemaster-judge-worker  | - RABBITMQ_URL: amqp://guest:guest@rabbitmq:5672
+codemaster-judge-worker  | - MONGO_URI: mongodb://admin:password@mongodb:27017/codemaster?authSource=admin
+codemaster-judge-worker  | - REDIS_URL: redis://redis:6379
+codemaster-judge-worker  | (node:18) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+codemaster-judge-worker  | (Use `node --trace-warnings ...` to show where the warning was created)
+codemaster-judge-worker  | (node:18) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+codemaster-judge-worker  | Judge Worker: Temp directory ready
+codemaster-judge-worker  | ❌ Judge Worker startup error: Error: connect ECONNREFUSED 172.19.0.3:5672
+codemaster-judge-worker  |     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16) {
+codemaster-judge-worker  |   errno: -111,
+codemaster-judge-worker  |   code: 'ECONNREFUSED',
+codemaster-judge-worker  |   syscall: 'connect',
+codemaster-judge-worker  |   address: '172.19.0.3',
+codemaster-judge-worker  |   port: 5672
+codemaster-judge-worker  | }
+codemaster-judge-worker  | 🔄 Retrying in 5 seconds...
+codemaster-judge-worker  | Judge Worker: Socket.IO connected: -4u6To4naeqnliyEAAAB
+codemaster-judge-worker  | Judge Worker: MongoDB connected
+codemaster-judge-worker  | Judge Worker: Starting in direct execution mode (no Docker)
+codemaster-judge-worker  | Environment variables:
+codemaster-judge-worker  | - RABBITMQ_URL: amqp://guest:guest@rabbitmq:5672
+codemaster-judge-worker  | - MONGO_URI: mongodb://admin:password@mongodb:27017/codemaster?authSource=admin
+codemaster-judge-worker  | - REDIS_URL: redis://redis:6379
+codemaster-judge-worker  | Enhanced Judge Worker is waiting for submissions...
+codemaster-judge-worker  | Judge Worker: Socket.IO disconnected
+codemaster-judge-worker  | Judge Worker: Socket.IO connection error: xhr poll error
+codemaster-judge-worker  | Judge Worker: Socket.IO connection error: xhr poll error
+codemaster-judge-worker  | Judge Worker: Socket.IO connected: 1T2HKBgt0BzjAOIMAAAB
+codemaster-judge-worker  | 🔄 Processing submission 68fc6dc12ef4946c451322fa for problem 68fc6bed524b3954b64143bb
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6dc12ef4946c451322fa: Processing
+codemaster-judge-worker  | Judging submission 68fc6dc12ef4946c451322fa for problem 68fc6bed524b3954b64143bb in python
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6dc12ef4946c451322fa: Processing
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6dc12ef4946c451322fa: Processing
+codemaster-judge-worker  | (node:18) [DEP0147] DeprecationWarning: In future versions of Node.js, fs.rmdir(path, { recursive: true }) will be removed. Use fs.rm(path, { recursive: true }) instead
+codemaster-judge-worker  | ❌ Execution failed for submission 68fc6dc12ef4946c451322fa:
+codemaster-judge-worker  |    Error: Runtime Error
+codemaster-judge-worker  |    Stderr:   File "/tmp/codemaster-judge/1761373634212-63he2kin2/solution.py", line 7
+codemaster-judge-worker  |     vjnogvd
+codemaster-judge-worker  |     ^^^^^^^
+codemaster-judge-worker  | IndentationError: expected an indented block after function definition on line 5
+codemaster-judge-worker  | 
+codemaster-judge-worker  |    Stdout: 
+codemaster-judge-worker  |    Test case input: 2
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6dc12ef4946c451322fa: Runtime Error
+codemaster-judge-worker  | Submission 68fc6dc12ef4946c451322fa failed: Runtime Error
+codemaster-judge-worker  | ✅ Completed processing submission 68fc6dc12ef4946c451322fa
+codemaster-judge-worker  | 🔄 Processing submission 68fc6e492ef4946c451322fc for problem 68fc6bed524b3954b64143bb
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6e492ef4946c451322fc: Processing
+codemaster-judge-worker  | Judging submission 68fc6e492ef4946c451322fc for problem 68fc6bed524b3954b64143bb in python
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6e492ef4946c451322fc: Processing
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6e492ef4946c451322fc: Processing
+codemaster-judge-worker  | ❌ Execution failed for submission 68fc6e492ef4946c451322fc:
+codemaster-judge-worker  |    Error: Runtime Error
+codemaster-judge-worker  |    Stderr:   File "/tmp/codemaster-judge/1761373770004-hrhc0d484/solution.py", line 7
+codemaster-judge-worker  |     vjnogvd
+codemaster-judge-worker  |     ^^^^^^^
+codemaster-judge-worker  | IndentationError: expected an indented block after function definition on line 5
+codemaster-judge-worker  | 
+codemaster-judge-worker  |    Stdout: 
+codemaster-judge-worker  |    Test case input: 2
+codemaster-judge-worker  | Judge Worker: Emitting to submission-68fc6e492ef4946c451322fc: Runtime Error
+codemaster-judge-worker  | Submission 68fc6e492ef4946c451322fc failed: Runtime Error
+codemaster-judge-worker  | ✅ Completed processing submission 68fc6e492ef4946c451322fc

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Two Sum - Correct Solution",
+    "type": "array-based",
+    "problemTitle": "Two Sum",
+    "code": "def two_sum(nums, target):\n    num_map = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in num_map:\n            return [num_map[complement], i]\n        num_map[num] = i\n    return []",
+    "expectedStatus": "Accepted",
+    "expectedAccuracy": 100,
+    "result": "FAILED",
+    "error": "Submission failed"
+  },
+  {
+    "name": "Add Binary - Correct Solution",
+    "type": "string-based",
+    "problemTitle": "Add Binary",
+    "code": "def add_binary(a, b):\n    return bin(int(a, 2) + int(b, 2))[2:]",
+    "expectedStatus": "Accepted",
+    "expectedAccuracy": 100,
+    "result": "FAILED",
+    "error": "Submission failed"
+  },
+  {
+    "name": "Min Stack - Correct Solution",
+    "type": "class-based",
+    "problemTitle": "Min Stack",
+    "code": "class MinStack:\n    def __init__(self):\n        self.stack = []\n        self.min_stack = []\n    \n    def push(self, val):\n        self.stack.append(val)\n        if not self.min_stack or val <= self.min_stack[-1]:\n            self.min_stack.append(val)\n    \n    def pop(self):\n        if self.stack[-1] == self.min_stack[-1]:\n            self.min_stack.pop()\n        self.stack.pop()\n    \n    def top(self):\n        return self.stack[-1]\n    \n    def get_min(self):\n        return self.min_stack[-1]",
+    "expectedStatus": "Accepted",
+    "expectedAccuracy": 100,
+    "result": "FAILED",
+    "error": "Submission failed"
+  },
+  {
+    "name": "Two Sum - Wrong Logic",
+    "type": "wrong-answer",
+    "problemTitle": "Two Sum",
+    "code": "def two_sum(nums, target):\n    return [0, 1]",
+    "expectedStatus": "Wrong Answer",
+    "expectedAccuracy": "less than 100",
+    "result": "FAILED",
+    "error": "Submission failed"
+  },
+  {
+    "name": "Runtime Error - Invalid Syntax",
+    "type": "runtime-error",
+    "problemTitle": "Two Sum",
+    "code": "def solution(arr, val):\n    this is not valid python syntax\n    return arr",
+    "expectedStatus": "Runtime Error",
+    "expectedAccuracy": 0,
+    "result": "FAILED",
+    "error": "Submission failed"
+  }
+]
